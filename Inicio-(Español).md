@@ -1,1 +1,1 @@
-Bienvenido a la página de diOS!
+Bienvenido a la página de diOS! El Sistema Operativo de interación soberana.
