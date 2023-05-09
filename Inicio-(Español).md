@@ -25,3 +25,5 @@ Niveles de interacción:
 - Unitario.
 - Combinativo.
 - Asociativo.
+
+Energía necesaria: La energía necesaria para el sustento del sistema es al menos la misma que la contenida en el ámbito que representa.
