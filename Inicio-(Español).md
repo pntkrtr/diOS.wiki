@@ -1,1 +1,1 @@
-Bienvenido a diOS
+Bienvenido a la página de diOS!
