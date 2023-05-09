@@ -1,4 +1,4 @@
-Bienvenido a la página de diOS! El Sistema Operativo de interacción soberana.
+Bienvenido a la página de SOis! El Sistema Operativo de interacción soberana.
 
 Sea, o no, el universo una simulación ejecutada en un hardware y dirigida por un sistema operativo.
 Sea, o no, el hardware gobernado por software, o ambos una única cosa.
