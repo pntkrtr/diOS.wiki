@@ -1,6 +1,7 @@
 Bienvenido a la página de SOis! El Sistema Operativo de interacción soberana.
 
 Sea, o no, el universo una simulación ejecutada en un hardware y dirigida por un sistema operativo.
+
 Sea, o no, el hardware gobernado por software, o ambos una única cosa.
 
 Las reglas que rigen el universo y sus propiedades, o un conjunto de ellas, pueden ser reproducidas en un "ámbito discreto" del propio universo.
