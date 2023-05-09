@@ -7,11 +7,20 @@ Las reglas que rigen el universo y sus propiedades, o un conjunto de ellas, pued
 
 Cada objeto, o unidad mínima, puede relacionarse con el resto de forma interactiva, reactiva o asociativa, según unas reglas generales y/o particulares.
 
-Partículas programables pueden formar enjambres que generen:
-- Moléculas programables.
-- Líquidos programables.
-- Geles programables.
+Partículas programables pueden formar enjambres que generen elementos programables:
+- Moléculas.
+- Gases.
+- Aerosoles.
+- Fluidos.
+> - Líquidos.
+> - Geles.
+- Elásticos.
+- Solidos.
+> - Elásticos.
+> - Plásticos.
 - Espacios (vacíos) programables.
 
 Niveles de interacción:
-- 
+- Unitario.
+- Combinativo.
+- Asociativo.
